@@ -1,4 +1,4 @@
-# Customer Success Analytics Platform
+# AI-Driven Customer Success Analytics Platform
 
 ---
 
