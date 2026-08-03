@@ -83,6 +83,9 @@ The Customer Health Dashboard provides Customer Success leadership with a single
 
 Rather than switching between multiple systems, users can analyze customer health, operational KPIs, commitment trends, and customer engagement from one centralized dashboard.
 
+*Executive view of customer health, operational KPIs, and CSM performance.*
+![Customer Health Artifact](assets/CustomerHealth1a.png)
+
 ---
 
 ## Dashboard Features
@@ -153,6 +156,9 @@ The Daily CSM Priority Rubric provides Customer Success Managers with a prioriti
 Rather than relying on manual review or individual judgment, the rubric evaluates every customer using standardized business rules and recommends the highest-impact actions for the day.
 
 Every recommendation is generated directly from live HubSpot data, with data issues being quantified by the points they result in, gamifying the process and ensuring CSM's have full visibility into task impact.
+
+*Prioritized daily work queue for Customer Success Managers.*
+![Daily CSM Priority Rubric Artifact](assets/CSMPriorityRubric2a.png)
 
 ---
 
