@@ -45,9 +45,7 @@ Customer Success and CRM data including:
 
 - Customer Health Grades & Flags
 - Customer Opportunity Segment
-- Coverage Rate and Estimated Savings Rate (ESR)
 - Quarterly Business Review (QBR) History
-- Revenue Metrics (MRR/ARR)
 
 ### Databricks Metric Views
 
@@ -56,22 +54,10 @@ Operational and financial metrics including:
 - Used Commitment Fees
 - Unused Commitment Fees
 - Historical Daily Billing Metrics
+- Coverage Rate and Estimated Savings Rate (ESR)
+- Revenue Metrics (MRR/ARR)
 
 HubSpot customer records are joined to Databricks Metric Views at a client level via Claude Cowork, removing the need for over-engineering and allowing operational customer health metrics and financial commitment data to be analyzed together.
-
----
-
-## Platform Architecture
-
-```text
-
-     HubSpot MCP       Databricks Metric Views
-          │                       │
-          └───────────┬───────────┘
-                      ▼
-     Claude Cowork Interactive Artifacts
-
-```
 
 ---
 
@@ -88,27 +74,24 @@ Rather than switching between multiple systems, users can analyze customer healt
 
 ---
 
-## Dashboard Features
+## Key Features
 
 The dashboard includes:
 
 - Executive KPI Summary
 - AI-generated Customer Health Insights
-- Grade Distribution
+- Customer Health Grade Distribution
 - Customer Success Manager Leaderboard
-- Quarterly Business Review (QBR) Coverage
-- Commitment Fee Trends
-- Unused Commitment Fee Trends
+- Quarterly Business Review (QBR) Schedules
+- Used & Unused Commitment Fee Trends
 - At-Risk Customer Trends
-- Average ESR Trends
-- Reserved Instances and Savings Plans Coverage Trends
 - Interactive Customer Table
 - Dark Mode / Light Mode Toggle
 - Persistent Filter and Dashboard State Memory
 
 ---
 
-## Dashboard Workflow
+## Artifact Workflow
 
 1. Retrieve live customer health information through HubSpot MCP.
 2. Query commitment management metrics from Databricks Metric Views.
@@ -119,21 +102,11 @@ The dashboard includes:
 
 ---
 
-## Technical Highlights
-
-### Centralized Filtering
-
-Every visualization—including KPI cards, charts, leaderboards, trend lines, QBR reporting, and customer tables—uses the same filtering engine.
-
-Whether filtering by Customer Segment, Customer Success Manager, Health Grade, Customer Flag, or customer search, every visualization reflects the exact same customer population, ensuring complete reporting consistency across the dashboard.
-
----
-
 ### Historical Snapshot Engine
 
-HubSpot does not expose historical values for Health Grades, Customer Flags, ESR, or Reserved Instances and Savings Plans Coverage via MCP.
+HubSpot MCP does not expose historical values for fields that are changed.
 
-To overcome this limitation, the dashboard captures snapshots of customer metrics as it is opened each day. These snapshots allow historical trend lines to be reconstructed over time while continuing to retrieve current customer information directly from HubSpot.
+To overcome this limitation, I framed Claude to take daily snapshots of customer metrics as it is opened. These snapshots allow historical trends to be reconstructed over time while continuing to retrieve current customer information directly from HubSpot.
 
 As additional snapshots accumulate, historical trend accuracy continually improves.
 
@@ -157,12 +130,14 @@ Rather than relying on manual review or individual judgment, the rubric evaluate
 
 Every recommendation is generated directly from live HubSpot data, with data issues being quantified by the points they result in, gamifying the process and ensuring CSM's have full visibility into task impact.
 
+The artifact is built to accurately respond to user prompts and queries so there is no wait time for responding to user questions. If a user does not understand a metric or what drives it, all they need to do is ask the artifact via chat.
+
 *Prioritized daily work queue for Customer Success Managers.*
 ![Daily CSM Priority Rubric Artifact](assets/CSMPriorityRubric2a.png)
 
 ---
 
-## Workflow
+## Artifact Workflow
 
 1. Select a Customer Success Manager.
 2. Retrieve that manager's active customer accounts from HubSpot.
@@ -198,7 +173,7 @@ Each recommendation includes:
 - Assign Customer Success Manager
 - Update Renewal Date
 - Improve Reserved Instances and Savings Plans Coverage
-- Update ESR
+- Review ESR
 
 ---
 
