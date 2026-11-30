@@ -177,6 +177,39 @@ Each recommendation includes:
 
 ---
 
+# Measuring Impact
+
+## Did the outreach work?
+
+Because the Historical Snapshot Engine records each customer's health grade every day, the platform can compare an account's grade before and after a CSM acts on a recommendation. We tested this with a pilot group of 75 accounts.
+
+## Results
+
+| Outcome | Accounts | Share |
+|---|---|---|
+| Grade rose from at-risk (D/F) to healthy (A/B) | 63 | 84% |
+| Stable, preferred low-touch reporting only | 10 | 13% |
+| Churned during the test period | 2 | 3% |
+
+Simply reaching out at the right time, to the right accounts, moved the large majority of at-risk customers back to healthy.
+
+## What we learned
+
+Not every customer wants more contact. About one in eight pilot accounts mainly valued our cloud spend visibility reports and preferred to be left alone. That points to a better design: segment accounts by engagement preference, so high-touch outreach goes where it helps and low-touch customers get automated reporting instead.
+
+## How it was measured
+
+1. The Priority Rubric flags at-risk accounts and recommends an action.
+2. The CSM completes the outreach, and the action is logged in HubSpot.
+3. The snapshot engine captures each account's health grade before and after outreach.
+4. Grade changes and churn are compared across the pilot group.
+
+## Limitations and next steps
+
+These results are observational. Accounts were not randomly assigned to receive outreach, so some improvement may come from other factors. A natural next step is a holdout group: withhold outreach from a small, random set of at-risk accounts to measure the true effect of reaching out.
+
+---
+
 ## Business Impact
 
 The Customer Success Analytics Platform provides:
