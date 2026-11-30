@@ -206,7 +206,8 @@ Not every customer wants more contact. About one in eight pilot accounts saw the
 
 ## Limitations and next steps
 
-These results are observational. Accounts were not randomly assigned to receive outreach, so some improvement may come from other factors. A natural next step is a holdout group, specifically targeted to a blend of high-touch and low-touch customers where we withhold outreach from a small set of at-risk accounts to measure the true effect of reaching out.
+These results are observational. Accounts were not randomly assigned to receive outreach, so some improvement may come from other factors. A natural next step is a holdout group, specifically targeted to a blend of high-touch and low-touch customers where we withhold outreach from a small set of at-risk accounts to measure the true effect of reaching out. 
+The process was then published to the rest of the customer base on a schedule to limit any issues from snowballing and avoid overstressing CSM bandwidth.
 
 ---
 
