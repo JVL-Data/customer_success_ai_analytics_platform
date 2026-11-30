@@ -195,7 +195,7 @@ Simply reaching out at the right time, to the right accounts, moved the large ma
 
 ## What we learned
 
-Not every customer wants more contact. About one in eight pilot accounts saw the most value in our cloud spend visibility reports and preferred to be left alone on a customer service level. That response pointed to a better design, whre I started to segment accounts by engagement preference. High-touch outreach only goes to customers that find the value in it, and low-touch customers receive automated reporting access and full account autonomy instead.
+Not every customer wants more contact. About one in eight pilot accounts saw the most value in our cloud spend visibility reports and preferred to be left alone on a customer service level. That response pointed to a better design where I started to segment accounts by engagement preference. High-touch outreach only goes to customers that find the value in it, and low-touch customers receive automated reporting access and full account autonomy instead.
 
 ## How it was measured
 
